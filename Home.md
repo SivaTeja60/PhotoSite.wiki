@@ -12,7 +12,7 @@ First, we will start with creating the application by creating three models user
 
 **<u>Following URLs are created:</u>**
 
-/user/index - displays a list of all users in the database
+/user/index - displays a list of all users in the database.
 
 /photo/index/id – return a web page displaying all of the photos belonging to that user.
 
