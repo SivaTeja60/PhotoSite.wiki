@@ -51,7 +51,7 @@ First, we will start with creating the application by creating three models user
 
 **<u>YOUTUBE VIDEO URL THAT FEATURES THE ENTIRE PROJECT FROM BEGINNING TO END</u> -** [https://www.youtube.com/watch?v=dX4gnqqO1Z4](https://www.youtube.com/watch?v=dX4gnqqO1Z4)
 
-**<u>URL OF WEBSITE DEPLOYED ON AWS</u> -** [http://35.173.102.81:3000/user/index](http://35.173.102.81:3000/user/index)
+**<u><h1>URL OF WEBSITE DEPLOYED ON AWS</h1></u> -** [http://35.173.102.81:3000/user/index](http://35.173.102.81:3000/user/index)
 
 # SECTION 5 - SPECIAL ISSUE 1
 
